@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151515">
+  <title>Sign in | MIA ELITE CHAUFFEURS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="visual-panel" aria-label="MIA ELITE CHAUFFEURS">
+      <img class="visual-image" src="luxury 4.jpeg">
+      <div class="visual-shade"></div>
+      <a class="brand" href="index.html">MIA <span>ELITE CHAUFFEURS</span></a>
+      <div class="visual-copy">
+        <p class="eyebrow">YOUR JOURNEY, REFINED</p>
+        <h1>Arrive feeling<br>every detail.</h1>
+        <p>Comfort, considered from collection to arrival.</p>
+      </div>
+      <p class="image-caption">A more comfortable way to travel.</p>
+    </section>
+
+    <section class="form-panel">
+      <a class="mobile-brand" href="index.html">MIA <span>ELITE CHAUFFEURS</span></a>
+
+      <div class="login-card">
+        <p class="eyebrow">CUSTOMER ACCOUNT</p>
+        <h2>Welcome back</h2>
+        <p class="intro">Sign in to view and manage your journeys.</p>
+
+        <form action="/login" method="post">
+          <div class="field">
+            <label for="email">Email address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            >
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="password">Password</label>
+              <a href="forgot-password.html">Forgot password?</a>
+            </div>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            >
+          </div>
+
+          <label class="remember">
+            <input type="checkbox" name="remember">
+            <span>Remember me</span>
+          </label>
+
+          <button type="submit">Sign in</button>
+        </form>
+
+        <p class="register">
+          New to MIA ELITE CHAUFFEURS?
+          <a href="register.html">Create an account</a>
+        </p>
+      </div>
+
+      <footer class="form-footer">
+        <a href="index.html">Back to home</a>
+        <span>© 2026 MIA ELITE CHAUFFEURS</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
